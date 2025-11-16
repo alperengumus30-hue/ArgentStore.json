@@ -1,0 +1,16 @@
+{
+  "apps": [
+    {
+      "name": "Zombie Arena",
+      "desc": "Aksiyon oyunu"
+    },
+    {
+      "name": "Foto Editör",
+      "desc": "Basit foto düzenleyici"
+    },
+    {
+      "name": "Müzik Çalar",
+      "desc": "Offline müzik oynatıcı"
+    }
+  ]
+}
